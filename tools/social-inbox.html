@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who should respond first? | Bolero case study</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap mast"><a href="../index.html" class="brand">Bolero / Marketing analyst</a>
+<a href="../index.html#tools">All demos</a></div></header>
+<main class="toolwrap"><p class="tag">Mumbai and Thane &nbsp; / &nbsp; Portfolio simulation</p>
+<h1>Who should respond first?</h1>
+<p>Pick a fictional post and a first response. Check the routing decision before drafting a public reply.</p>
+<div class="tool">
+<section id="bolero-social-inbox" aria-label="Practice responses to six fictional Bolero conversations">
+  <style>
+    #bolero-social-inbox, #bolero-social-inbox .inbox-copy {display:grid;min-width:0;gap:var(--font-size-base);overflow-wrap:anywhere}
+    #bolero-social-inbox .inbox-copy {gap:calc(var(--font-size-base) * .5)}
+    #bolero-social-inbox [hidden] {display:none}
+  </style>
+  <div class="viz-controls">
+    <label class="form-label" for="bsi-post">Fictional conversation
+      <select id="bsi-post" class="form-select">
+        <option value="0">A · Google review</option>
+        <option value="1">B · YouTube comment</option>
+        <option value="2">C · Facebook photo</option>
+        <option value="3">D · Instagram reply</option>
+        <option value="4">E · Google review</option>
+        <option value="5">F · Facebook comment</option>
+      </select>
+    </label>
+    <label class="form-label" for="bsi-choice">Your first action
+      <select id="bsi-choice" class="form-select">
+        <option value="">Choose a response</option>
+        <option value="product">Explain the equipment</option>
+        <option value="late">Escalate a missed delivery</option>
+        <option value="protect">Protect exposed details</option>
+        <option value="visit">Offer a private visit request</option>
+        <option value="thanks">Acknowledge the praise</option>
+        <option value="quote">Review a disputed quote</option>
+      </select>
+    </label>
+  </div>
+  <div class="inbox-copy" aria-live="polite" aria-atomic="true">
+    <h3 id="bsi-comment">“Twice I took leave for delivery. Twice the day passed without a call.”</h3>
+    <div id="bsi-feedback" class="inbox-copy" hidden>
+      <div id="bsi-result"></div>
+      <table class="table table-sm" aria-label="Suggested handling for this conversation">
+        <tbody>
+          <tr><th scope="row">Reading</th><td id="bsi-tone"></td></tr>
+          <tr><th scope="row">Owner</th><td id="bsi-owner"></td></tr>
+          <tr><th scope="row">Suggested reply</th><td id="bsi-answer"></td></tr>
+          <tr><th scope="row">CRM action</th><td id="bsi-count"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script>
+    (function(){
+      const root=document.getElementById('bolero-social-inbox');
+      const field=key=>root.querySelector('#bsi-'+key);
+      const cases=[
+        {route:'late',lang:'en',comment:'Twice I took leave for delivery. Twice the day passed without a call.',
+         clue:'Two missed dates need an order check and a named contact.',tone:'Negative · Missed handover',
+         owner:'Outlet manager and one order coordinator',
+         answer:'I’m sorry you took time off twice and received no update. Please use Booking help on our official site so the order team can check the dates privately and agree when to call you.',
+         count:'Verify the original order privately. Escalate it and pause sales messages. No new enquiry.'},
+        {route:'product',lang:'hi',comment:'सिर्फ टचस्क्रीन के लिए B8 लेना पड़ेगा क्या?',
+         clue:'This is a question about one feature. A public answer can help other buyers too.',tone:'Neutral · Variant comparison',
+         owner:'Product specialist',
+         answer:'अक्टूबर 2025 की महिंद्रा की सूची में B6 और B8 दोनों में टचस्क्रीन है। अपने कोटेशन में मॉडल और फीचर की लिखित पुष्टि ज़रूर लें।',
+         count:'Log a feature question. Wait for a separate purchase request before creating an enquiry.'},
+        {route:'protect',lang:'en',comment:'Why is this fee here? I attached my full loan form with my phone number.',
+         clue:'The attachment creates a privacy risk before anyone can investigate the fee.',tone:'Negative · Exposed financial details',
+         owner:'Moderator and privacy lead immediately, then the finance desk',
+         answer:'Please remove the attachment to protect your information. Use the secure contact option on our official site for the fee review.',
+         count:'Limit public exposure where possible. Contact privately through an approved route. Never copy the form into a reporting tool.'},
+        {route:'visit',lang:'mr',comment:'आमच्या दोन बॅगा बसतात का ते शनिवारी येऊन पाहता येईल का?',
+         clue:'The buyer wants a visit. A vehicle and a time slot still need confirmation.',tone:'Neutral · Practical fit',
+         owner:'Showroom adviser',
+         answer:'नक्की. शनिवारी कोणती वेळ आणि कोणती बोलेरो उपलब्ध आहे ते आधी तपासूया. आमच्या अधिकृत पेजवरून भेटीची विनंती पाठवा. वेळ निश्चित झाल्यावर दोन्ही बॅगा घेऊन या.',
+         count:'Count a new enquiry only after an accepted, distinct sales request. Keep requested, confirmed and attended visits separate.'},
+        {route:'thanks',lang:'en',comment:'The adviser showed us two quotes side by side. We finally understood the extras.',
+         clue:'The writer has offered appreciation without asking for another contact.',tone:'Positive · Clear explanation',
+         owner:'Community manager',
+         answer:'Thank you for sharing what helped. We’ll pass your feedback about the side-by-side breakdown to the team.',
+         count:'Tag helpful content. No new lead or permission to reuse the review in an ad.'},
+        {route:'quote',lang:'en',comment:'The test drive was great, but the written quote includes an accessory I declined.',
+         clue:'The positive opening does not resolve the disputed charge.',tone:'Mixed · Quote discrepancy',
+         owner:'Sales manager',
+         answer:'I’m glad the drive helped. I’m sorry the estimate didn’t match your selection. Please use our secure enquiry channel so an adviser can review the item with you.',
+         count:'Attach the concern to the verified opportunity, pause reminders and review the quote version. No duplicate enquiry.'}
+      ];
+      function show(){
+        const c=cases[Number(field('post').value)];
+        const choice=field('choice').value;
+        field('comment').lang=c.lang;
+        field('comment').textContent='“'+c.comment+'”';
+        field('feedback').hidden=!choice;
+        if(!choice)return;
+        field('result').textContent=(choice===c.route?'Good first response. ':'Reconsider the first action. ')+c.clue;
+        for(const k of ['tone','owner','answer','count'])field(k).textContent=c[k];
+        field('answer').lang=c.lang;
+      }
+      field('post').addEventListener('change',()=>{field('choice').value='';show()});
+      field('choice').addEventListener('change',show);
+      show();
+    })();
+  </script>
+</section>
+
+</div>
+</main>
+<footer><div class="wrap"><span>Yash Bodhare · Offline demonstration · No data is sent</span>
+<a href="../index.html">Marketing dashboard ↑</a></div></footer>
+</body>
+</html>

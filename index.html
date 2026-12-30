@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolero sales and marketing | Yash Bodhare</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/figures.js"></script>
+<script defer src="assets/report.js"></script>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="mast"><span class="brand">Yash Bodhare &nbsp; / &nbsp; Marketing analyst</span>
+   <nav aria-label="Case sections"><a href="#buyers">Enquiries</a><a href="#sales">Sales</a><a href="#pilot">Ad spend</a><a href="#tools">Demos</a></nav>
+  </div>
+  <div class="hero">
+   <div><p class="tag">Mumbai and Thane &nbsp; / &nbsp; Aug–Oct 2026 &nbsp; / &nbsp; Simulation</p>
+    <h1>Should the dealership buy more Bolero leads?</h1>
+    <p>Thane outlet T01 attracted the most bookings, but 11 of its 30 buyers cancelled. At T02, three orders were still overdue at the end of November.</p></div>
+   <aside><span class="tag">Recommended extra ad spend</span><b>₹0 for now</b><p>Investigate cancellations, update waiting buyers and confirm the sales target before testing paid search.</p></aside>
+  </div>
+ </div>
+</header>
+<main>
+<noscript>Enable JavaScript for the filters. The full analysis is also available in README.md.</noscript>
+<section id="buyers">
+ <p class="tag">Enquiries &nbsp; / &nbsp; 30 days from first enquiry</p>
+ <h2>Where did buyers leave?</h2>
+ <p>Filter the enquiries opened in August–October. Compare T01 phone bookings with the same outlet across all sources. The source records how an enquiry arrived. It cannot identify a paid campaign.</p>
+ <div class="controls">
+  <label>Outlet<select id="outlet"><option value="">All four outlets</option><option value="M01">M01 · Mumbai</option><option value="M02">M02 · Mumbai</option><option value="T01">T01 · Thane</option><option value="T02">T02 · Thane</option></select></label>
+  <label>Enquiry source<select id="channel"><option value="">All sources</option><option>Digital</option><option>Event</option><option>Phone</option><option>Referral</option><option>Walk-in</option></select></label>
+  <button id="example">Inspect T01 phone</button><button id="clear">Reset</button>
+ </div>
+ <div class="metric" id="stats" aria-live="polite"></div>
+ <div class="split">
+  <article class="card"><h3>Share of enquiries reaching each stage</h3><div id="funnel"></div>
+   <p class="muted" id="drives"></p></article>
+  <article class="card feature"><h3>What happened to the bookings?</h3><div id="states"></div><p id="lag" class="note"></p></article>
+ </div>
+ <div class="grid" style="margin-top:18px">
+  <article class="card"><h3>Timing changes the source comparison</h3><div id="channels"></div></article>
+  <article class="card"><h3>How to use this comparison</h3><p>The November cutoff gives older enquiries more time to convert. Use it for delayed delivery checks. Compare sources over equal windows before changing any budget.</p><p id="timing"></p><p class="muted">The table uses the selected outlet and always compares all sources. Small groups can shift sharply with one extra handover.</p></article>
+ </div>
+</section>
+<section id="sales">
+ <p class="tag">Sales and fulfilment &nbsp; / &nbsp; All four outlets</p>
+ <h2>One sales total, two targets</h2>
+ <p>Count handovers in August–October, regardless of enquiry date. Bolero met Plan A and fell 30 units short of Plan B. Confirm which plan the outlet is working to before calling this a demand gap.</p>
+ <div class="metric" id="ledger"></div>
+ <div class="grid">
+  <article class="card"><h3>Deliveries against targets</h3><div id="plans"></div><p>Of the 60 handovers, 46 also count in the 30-day funnel. Seven came from earlier enquiries and seven took longer than 30 days.</p><p class="muted">Ten November deliveries complete the 56 within 30 days. Their missing finance records prevent a full cohort contribution calculation.</p></article>
+  <article class="card"><h3>Seven overdue orders on 30 November</h3><div id="queue"></div><p class="muted">Each row is a record to check. Missing milestones cannot establish the cause of delay.</p></article>
+ </div>
+</section>
+<section id="pilot">
+ <p class="tag">Proposed T02 pilot &nbsp; / &nbsp; Sensitivity analysis</p>
+ <h2>When does a 114× return on ad spend lose money?</h2>
+ <p>Only the contribution from additional sales pays for the campaign. Try a lower share of genuinely additional buyers. The sales credited to advertising can stay the same while the business loses money.</p>
+ <div class="controls" id="presets"></div>
+ <div class="grid">
+  <article class="card"><h3 id="scenario"></h3><div id="model"></div></article>
+  <article class="card feature" aria-live="polite"><h3>Expected contribution after campaign costs</h3><div id="net" class="big"></div><p id="reason"></p><p class="muted">The scenario uses ₹7.60 lakh sales and ₹50,000 contribution per vehicle. Both are group averages. Fractional deliveries represent expected values.</p><a href="tools/search-economics.html">Change the assumptions →</a></article>
+ </div>
+ <p class="note"><strong>Conditions for a test.</strong> Resolve overdue cases and verify stock, staff capacity and tracking. If a demand gap remains, stop at the earliest of 28 days, ₹4,000 media, 200 clicks or ten accepted requests. The ₹10,000 in other costs stays in the model. This pilot would test the enquiry process. Measuring additional sales needs a larger controlled study.</p>
+</section>
+<section id="tools">
+ <p class="tag">Offline demonstrations</p>
+ <h2>Try a dealership decision</h2>
+ <div class="tiles">
+  <a class="card" href="tools/buyer-guide.html?version=B"><h3>Buyer guide</h3><p>Compare a feature selector with a table. Prepare a request in three languages or route an overdue order.</p></a>
+  <a class="card" href="tools/quote-review.html"><h3>CRM follow-up</h3><p>See how permission and the latest order status change the next action.</p></a>
+  <a class="card" href="tools/social-inbox.html"><h3>Social inbox</h3><p>Decide which team should respond to six fictional public messages.</p></a>
+  <a class="card" href="tools/search-economics.html"><h3>Paid search model</h3><p>Change click costs, acceptance, qualification and incremental share.</p></a>
+  <a class="card" href="tools/break-even.html"><h3>Break-even calculator</h3><p>Explore a separate ₹1 lakh scenario. How many additional sales would cover the cost?</p></a>
+  <article class="card"><h3>Source records</h3><p><a href="results/by-outlet.csv">Outlet totals</a> · <a href="results/delivery-bridge.csv">Delivery reconciliation</a> · <a href="results/pilot-scenarios.csv">Pilot scenarios</a> · <a href="data/search-results.csv">Search sample</a></p></article>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Yash Bodhare · Independent portfolio simulation · No live advertising or customer data</span><a href="#buyers">Back to filters ↑</a></div></footer>
+</body>
+</html>

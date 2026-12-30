@@ -1,0 +1,398 @@
+enquiry_id,opened_on,outlet,model,source,preference,contact_on,qualified_on,test_drive_on,quote_on,status_at_cutoff,lost_on,loss_reason
+ENQ-03852,2026-08-06,M01,Bolero,Referral,Features,2026-08-07,2026-08-08,2026-08-09,,Lost,2026-08-25,Monthly payment
+ENQ-03853,2026-08-23,T02,Bolero,Digital,Running cost,2026-08-23,,,,Lost,2026-08-30,No reason recorded
+ENQ-03854,2026-08-15,M01,Bolero,Referral,Availability,2026-08-16,2026-08-17,2026-08-18,2026-08-18,Lost,2026-08-26,Monthly payment
+ENQ-03855,2026-09-01,M02,Bolero,Phone,Space,2026-09-02,2026-09-02,2026-09-03,2026-09-03,Delivered,,
+ENQ-03856,2026-10-12,T02,Bolero,Walk-in,Availability,2026-10-13,2026-10-13,2026-10-14,2026-10-14,Open,,
+ENQ-03857,2026-10-24,T01,Bolero,Phone,Availability,2026-10-24,2026-10-24,2026-10-25,2026-10-25,Delivered,,
+ENQ-03858,2026-10-29,T01,Bolero,Referral,Space,2026-10-29,2026-10-30,2026-10-31,2026-10-31,Lost,2026-11-14,Alternative offer
+ENQ-03859,2026-09-06,T01,Bolero,Digital,Availability,2026-09-07,2026-09-08,,2026-09-09,Delivered,,
+ENQ-03860,2026-09-02,T02,Bolero,Referral,Monthly payment,2026-09-02,2026-09-03,,2026-09-04,Lost,2026-09-12,No reason recorded
+ENQ-03861,2026-08-24,T02,Bolero,Digital,Running cost,2026-08-25,2026-08-26,,2026-08-27,Open,,
+ENQ-03862,2026-09-17,T02,Bolero,Event,Availability,,,,,Lost,2026-09-27,No reason recorded
+ENQ-03863,2026-10-30,M01,Bolero,Event,Space,,,,,Lost,2026-11-14,No reason recorded
+ENQ-03864,2026-08-04,T02,Bolero,Event,Monthly payment,2026-08-04,2026-08-05,2026-08-06,2026-08-06,Delivered,,
+ENQ-03865,2026-09-18,M01,Bolero,Walk-in,Space,2026-09-18,,,,Lost,2026-10-03,Postponed purchase
+ENQ-03866,2026-08-12,M02,Bolero,Event,Monthly payment,2026-08-13,,,,Lost,2026-08-18,Postponed purchase
+ENQ-03867,2026-10-10,M01,Bolero,Digital,Space,,,,,Lost,2026-10-15,No reason recorded
+ENQ-03868,2026-09-13,M01,Bolero,Event,Features,2026-09-14,2026-09-14,2026-09-15,,Lost,2026-09-28,Monthly payment
+ENQ-03869,2026-08-16,M01,Bolero,Walk-in,Running cost,2026-08-16,2026-08-17,,2026-08-18,Lost,2026-08-27,Alternative offer
+ENQ-03870,2026-10-25,T02,Bolero,Digital,Features,,,,,Lost,2026-11-02,No reason recorded
+ENQ-03871,2026-10-01,M02,Bolero,Referral,Running cost,2026-10-01,2026-10-01,,,Open,,
+ENQ-03872,2026-08-18,T01,Bolero,Referral,Space,2026-08-19,2026-08-20,2026-08-21,,Lost,2026-09-01,Vehicle availability
+ENQ-03873,2026-08-14,M02,Bolero,Digital,Monthly payment,2026-08-15,2026-08-16,2026-08-17,2026-08-17,Cancelled,,
+ENQ-03874,2026-10-06,M01,Bolero,Digital,Running cost,2026-10-07,2026-10-07,2026-10-08,2026-10-08,Delivered,,
+ENQ-03875,2026-09-08,T01,Bolero,Digital,Availability,,,,,Lost,2026-09-28,No reason recorded
+ENQ-03876,2026-09-27,M01,Bolero,Event,Space,2026-09-28,2026-09-29,2026-09-30,2026-09-30,Delivered,,
+ENQ-03877,2026-10-15,M01,Bolero,Referral,Running cost,2026-10-15,,,,Lost,2026-10-20,Postponed purchase
+ENQ-03878,2026-09-21,M01,Bolero,Event,Availability,2026-09-22,2026-09-22,2026-09-23,2026-09-23,Lost,2026-10-10,Timing
+ENQ-03879,2026-09-07,M02,Bolero,Digital,Running cost,2026-09-08,2026-09-09,2026-09-10,2026-09-10,Lost,2026-09-16,Monthly payment
+ENQ-03880,2026-08-16,M01,Bolero,Digital,Availability,2026-08-17,2026-08-18,2026-08-19,2026-08-19,Lost,2026-08-28,No reason recorded
+ENQ-03881,2026-10-26,M01,Bolero,Digital,Space,2026-10-26,2026-10-26,2026-10-27,2026-10-27,Lost,2026-11-01,No reason recorded
+ENQ-03882,2026-09-08,T02,Bolero,Digital,Availability,2026-09-09,2026-09-10,2026-09-11,,Lost,2026-09-15,Timing
+ENQ-03883,2026-08-25,M02,Bolero,Event,Availability,2026-08-26,2026-08-27,2026-08-28,,Lost,2026-09-13,No reason recorded
+ENQ-03884,2026-09-14,T02,Bolero,Digital,Availability,2026-09-14,2026-09-14,2026-09-15,2026-09-15,Lost,2026-09-29,Monthly payment
+ENQ-03885,2026-09-01,T02,Bolero,Event,Running cost,2026-09-01,2026-09-01,2026-09-02,2026-09-02,Lost,2026-09-11,Alternative offer
+ENQ-03886,2026-10-18,M02,Bolero,Digital,Space,2026-10-19,,,,Lost,2026-10-31,No reason recorded
+ENQ-03887,2026-09-02,T02,Bolero,Event,Features,,,,,Open,,
+ENQ-03888,2026-10-17,T02,Bolero,Event,Monthly payment,2026-10-18,2026-10-18,,2026-10-19,Lost,2026-10-29,No reason recorded
+ENQ-03889,2026-09-25,T01,Bolero,Referral,Space,2026-09-26,2026-09-27,2026-09-28,2026-09-28,Delivered,,
+ENQ-03890,2026-10-27,T01,Bolero,Referral,Monthly payment,2026-10-28,2026-10-28,2026-10-29,,Lost,2026-11-01,Vehicle availability
+ENQ-03891,2026-08-09,M02,Bolero,Digital,Availability,2026-08-09,2026-08-10,2026-08-11,2026-08-11,Delivered,,
+ENQ-03892,2026-09-15,M02,Bolero,Referral,Features,2026-09-16,2026-09-17,2026-09-18,2026-09-18,Lost,2026-09-26,No reason recorded
+ENQ-03893,2026-09-19,M02,Bolero,Digital,Space,2026-09-20,2026-09-20,,,Open,,
+ENQ-03894,2026-10-11,T02,Bolero,Walk-in,Availability,2026-10-12,,,,Lost,2026-10-19,No reason recorded
+ENQ-03895,2026-08-28,M01,Bolero,Phone,Monthly payment,2026-08-28,2026-08-29,2026-08-30,2026-08-30,Lost,2026-09-14,No reason recorded
+ENQ-03896,2026-09-08,T01,Bolero,Digital,Features,2026-09-08,2026-09-08,,2026-09-09,Lost,2026-09-29,Timing
+ENQ-03897,2026-10-31,M01,Bolero,Phone,Monthly payment,2026-11-01,2026-11-02,2026-11-03,2026-11-03,Delivered,,
+ENQ-03898,2026-08-13,M01,Bolero,Digital,Availability,2026-08-14,2026-08-15,2026-08-16,2026-08-16,Lost,2026-08-19,Vehicle availability
+ENQ-03899,2026-08-27,M01,Bolero,Digital,Monthly payment,2026-08-27,,,,Lost,2026-09-08,No reason recorded
+ENQ-03900,2026-10-15,M01,Bolero,Digital,Space,2026-10-15,,,,Lost,2026-10-24,Postponed purchase
+ENQ-03901,2026-08-01,M01,Bolero,Phone,Features,2026-08-01,2026-08-02,2026-08-03,,Lost,2026-08-21,Alternative offer
+ENQ-03902,2026-08-20,M01,Bolero,Digital,Availability,2026-08-21,2026-08-21,,2026-08-22,Delivered,,
+ENQ-03903,2026-10-14,T01,Bolero,Digital,Running cost,2026-10-15,2026-10-15,2026-10-16,2026-10-16,Open,,
+ENQ-03904,2026-09-23,M01,Bolero,Phone,Monthly payment,2026-09-23,2026-09-23,2026-09-24,2026-09-24,Open,,
+ENQ-03905,2026-10-28,T01,Bolero,Event,Monthly payment,2026-10-28,2026-10-28,,,Lost,2026-11-01,No reason recorded
+ENQ-03906,2026-10-23,M02,Bolero,Digital,Monthly payment,2026-10-23,2026-10-23,2026-10-24,,Lost,2026-11-02,Monthly payment
+ENQ-03907,2026-09-27,M01,Bolero,Walk-in,Monthly payment,2026-09-28,2026-09-29,2026-09-30,2026-09-30,Lost,2026-10-17,Alternative offer
+ENQ-03908,2026-08-01,M02,Bolero,Event,Running cost,2026-08-02,2026-08-02,2026-08-03,2026-08-03,Lost,2026-08-12,Timing
+ENQ-03909,2026-10-09,M01,Bolero,Phone,Running cost,2026-10-10,2026-10-11,,,Lost,2026-10-17,Vehicle availability
+ENQ-03910,2026-10-08,T01,Bolero,Event,Running cost,,,,,Lost,2026-10-14,No reason recorded
+ENQ-03911,2026-08-31,M02,Bolero,Digital,Running cost,2026-08-31,,,,Lost,2026-09-12,Postponed purchase
+ENQ-03912,2026-07-22,T02,Bolero,Digital,Availability,2026-07-22,2026-07-23,2026-07-24,2026-07-24,Delivered,,
+ENQ-03913,2026-10-23,M01,Bolero,Phone,Running cost,2026-10-23,,,,Open,,
+ENQ-03914,2026-10-09,T01,Bolero,Phone,Running cost,2026-10-10,2026-10-10,2026-10-11,,Lost,2026-10-26,Vehicle availability
+ENQ-03915,2026-10-03,M01,Bolero,Phone,Availability,2026-10-03,,,,Open,,
+ENQ-03916,2026-09-09,M02,Bolero,Phone,Features,2026-09-10,2026-09-10,,2026-09-11,Lost,2026-09-17,Monthly payment
+ENQ-03917,2026-10-12,T01,Bolero,Phone,Monthly payment,2026-10-12,2026-10-13,,,Lost,2026-10-22,Vehicle availability
+ENQ-03918,2026-08-14,T02,Bolero,Event,Features,,,,,Lost,2026-08-21,No reason recorded
+ENQ-03919,2026-08-15,M01,Bolero,Digital,Availability,,,,,Open,,
+ENQ-03920,2026-10-16,M01,Bolero,Digital,Features,2026-10-16,2026-10-16,,2026-10-17,Cancelled,,
+ENQ-03921,2026-09-20,M02,Bolero,Referral,Running cost,2026-09-21,2026-09-22,2026-09-23,2026-09-23,Lost,2026-10-06,Alternative offer
+ENQ-03922,2026-08-22,T01,Bolero,Event,Monthly payment,2026-08-22,2026-08-22,,,Open,,
+ENQ-03923,2026-10-13,T01,Bolero,Digital,Monthly payment,2026-10-14,,,,Open,,
+ENQ-03924,2026-09-15,M01,Bolero,Referral,Availability,2026-09-15,2026-09-15,2026-09-16,2026-09-16,Delivered,,
+ENQ-03925,2026-09-03,M01,Bolero,Phone,Space,,,,,Lost,2026-09-11,No reason recorded
+ENQ-03926,2026-10-11,M02,Bolero,Digital,Space,2026-10-11,2026-10-11,,,Open,,
+ENQ-03927,2026-07-31,M01,Bolero,Phone,Monthly payment,2026-07-31,2026-08-01,2026-08-02,2026-08-02,Delivered,,
+ENQ-03928,2026-08-30,T01,Bolero,Phone,Availability,2026-08-30,2026-08-30,,2026-08-31,Delivered,,
+ENQ-03929,2026-09-05,M01,Bolero,Referral,Features,2026-09-05,2026-09-05,2026-09-06,2026-09-06,Lost,2026-09-14,Alternative offer
+ENQ-03930,2026-10-09,T01,Bolero,Digital,Features,2026-10-09,2026-10-10,2026-10-11,2026-10-11,Delivered,,
+ENQ-03931,2026-08-13,T02,Bolero,Digital,Running cost,2026-08-13,2026-08-13,2026-08-14,,Lost,2026-08-27,Vehicle availability
+ENQ-03932,2026-08-04,T01,Bolero,Digital,Monthly payment,2026-08-04,2026-08-05,,2026-08-06,Lost,2026-08-18,No reason recorded
+ENQ-03933,2026-08-07,T01,Bolero,Digital,Running cost,2026-08-08,2026-08-09,,,Lost,2026-08-24,Vehicle availability
+ENQ-03934,2026-08-07,M02,Bolero,Walk-in,Monthly payment,2026-08-07,2026-08-08,2026-08-09,2026-08-09,Cancelled,,
+ENQ-03935,2026-08-20,M01,Bolero,Walk-in,Features,2026-08-21,2026-08-21,,2026-08-22,Delivered,,
+ENQ-03936,2026-09-14,M01,Bolero,Event,Availability,2026-09-14,2026-09-14,2026-09-15,2026-09-15,Delivered,,
+ENQ-03937,2026-09-18,M02,Bolero,Digital,Space,2026-09-19,2026-09-20,,2026-09-21,Lost,2026-09-27,Timing
+ENQ-03938,2026-08-12,T02,Bolero,Walk-in,Space,2026-08-13,,,,Lost,2026-08-25,No reason recorded
+ENQ-03939,2026-09-04,M01,Bolero,Digital,Running cost,2026-09-05,,,,Open,,
+ENQ-03940,2026-08-12,T01,Bolero,Phone,Space,2026-08-13,2026-08-13,2026-08-14,2026-08-14,Cancelled,,
+ENQ-03941,2026-08-11,T01,Bolero,Walk-in,Space,2026-08-12,2026-08-12,2026-08-13,2026-08-13,Delivered,,
+ENQ-03942,2026-08-22,M01,Bolero,Phone,Availability,2026-08-22,2026-08-22,2026-08-23,2026-08-23,Open,,
+ENQ-03943,2026-08-07,M02,Bolero,Digital,Features,2026-08-07,2026-08-07,2026-08-08,2026-08-08,Lost,2026-08-27,No reason recorded
+ENQ-03944,2026-09-03,M02,Bolero,Phone,Features,2026-09-04,,,,Lost,2026-09-10,Postponed purchase
+ENQ-03945,2026-10-12,M02,Bolero,Walk-in,Monthly payment,2026-10-12,2026-10-12,2026-10-13,,Open,,
+ENQ-03946,2026-09-19,T01,Bolero,Digital,Features,2026-09-19,2026-09-20,2026-09-21,2026-09-21,Delivered,,
+ENQ-03947,2026-09-05,M02,Bolero,Event,Monthly payment,2026-09-06,2026-09-07,2026-09-08,2026-09-08,Delivered,,
+ENQ-03948,2026-10-26,T01,Bolero,Digital,Monthly payment,2026-10-27,2026-10-27,2026-10-28,2026-10-28,Open,,
+ENQ-03949,2026-09-28,M02,Bolero,Event,Features,2026-09-29,2026-09-30,2026-10-01,2026-10-01,Lost,2026-10-02,Timing
+ENQ-03950,2026-09-04,M02,Bolero,Digital,Space,2026-09-05,2026-09-06,2026-09-07,,Lost,2026-09-19,Alternative offer
+ENQ-03951,2026-08-30,T01,Bolero,Referral,Monthly payment,2026-08-30,2026-08-30,,,Lost,2026-09-18,No reason recorded
+ENQ-03952,2026-10-12,M01,Bolero,Walk-in,Space,2026-10-13,2026-10-13,,,Lost,2026-10-19,Alternative offer
+ENQ-03953,2026-08-26,M02,Bolero,Walk-in,Availability,2026-08-26,2026-08-27,2026-08-28,2026-08-28,Open,,
+ENQ-03954,2026-09-29,T01,Bolero,Referral,Space,2026-09-29,,,,Lost,2026-10-08,No reason recorded
+ENQ-03955,2026-09-08,M01,Bolero,Walk-in,Availability,2026-09-08,2026-09-08,2026-09-09,,Lost,2026-09-26,No reason recorded
+ENQ-03956,2026-10-29,M01,Bolero,Referral,Features,2026-10-29,2026-10-29,2026-10-30,2026-10-30,Cancelled,,
+ENQ-03957,2026-10-23,T02,Bolero,Phone,Running cost,2026-10-23,,,,Lost,2026-11-04,No reason recorded
+ENQ-03958,2026-08-12,T01,Bolero,Walk-in,Availability,2026-08-13,2026-08-14,2026-08-15,,Lost,2026-09-01,No reason recorded
+ENQ-03959,2026-08-03,T02,Bolero,Referral,Monthly payment,2026-08-04,,,,Lost,2026-08-10,No reason recorded
+ENQ-03960,2026-10-02,T01,Bolero,Walk-in,Space,2026-10-03,,,,Lost,2026-10-10,No reason recorded
+ENQ-03961,2026-09-21,T01,Bolero,Event,Availability,,,,,Lost,2026-09-30,No reason recorded
+ENQ-03962,2026-08-05,M02,Bolero,Phone,Space,,,,,Lost,2026-08-14,No reason recorded
+ENQ-03963,2026-10-22,T01,Bolero,Referral,Running cost,2026-10-23,2026-10-24,2026-10-25,2026-10-25,Lost,2026-11-05,Monthly payment
+ENQ-03964,2026-08-19,M01,Bolero,Event,Space,2026-08-19,2026-08-19,2026-08-20,2026-08-20,Lost,2026-09-09,Vehicle availability
+ENQ-03965,2026-10-29,T02,Bolero,Event,Features,2026-10-30,,,,Open,,
+ENQ-03966,2026-09-08,T01,Bolero,Phone,Running cost,2026-09-09,2026-09-10,2026-09-11,2026-09-11,Lost,2026-09-15,Timing
+ENQ-03967,2026-10-15,M01,Bolero,Event,Monthly payment,2026-10-15,,,,Lost,2026-10-19,No reason recorded
+ENQ-03968,2026-09-18,T01,Bolero,Phone,Features,2026-09-19,2026-09-20,2026-09-21,2026-09-21,Cancelled,,
+ENQ-03969,2026-09-26,M02,Bolero,Event,Monthly payment,2026-09-27,2026-09-27,,,Open,,
+ENQ-03970,2026-10-10,M02,Bolero,Digital,Features,2026-10-10,2026-10-11,,2026-10-12,Open,,
+ENQ-03971,2026-08-17,M01,Bolero,Walk-in,Availability,2026-08-17,,,,Lost,2026-08-21,Postponed purchase
+ENQ-03972,2026-09-01,M01,Bolero,Digital,Running cost,2026-09-01,,,,Lost,2026-09-08,No reason recorded
+ENQ-03973,2026-10-27,T01,Bolero,Walk-in,Running cost,2026-10-27,,,,Open,,
+ENQ-03974,2026-08-22,M02,Bolero,Referral,Features,2026-08-22,2026-08-22,2026-08-23,,Open,,
+ENQ-03975,2026-09-04,M01,Bolero,Digital,Availability,2026-09-05,,,,Open,,
+ENQ-03976,2026-08-15,M01,Bolero,Event,Space,2026-08-15,2026-08-16,,2026-08-17,Lost,2026-08-22,Vehicle availability
+ENQ-03977,2026-08-02,T02,Bolero,Digital,Availability,2026-08-02,2026-08-02,2026-08-03,2026-08-03,Delivered,,
+ENQ-03978,2026-08-21,M01,Bolero,Phone,Monthly payment,,,,,Lost,2026-09-02,No reason recorded
+ENQ-03979,2026-10-04,M02,Bolero,Event,Features,2026-10-05,2026-10-05,2026-10-06,2026-10-06,Open,,
+ENQ-03980,2026-09-05,M02,Bolero,Walk-in,Running cost,2026-09-06,2026-09-06,,2026-09-07,Delivered,,
+ENQ-03981,2026-09-02,M02,Bolero,Digital,Availability,2026-09-02,2026-09-03,2026-09-04,2026-09-04,Lost,2026-09-18,No reason recorded
+ENQ-03982,2026-08-22,T01,Bolero,Walk-in,Space,2026-08-22,2026-08-22,2026-08-23,2026-08-23,Open,,
+ENQ-03983,2026-09-15,M02,Bolero,Walk-in,Running cost,2026-09-16,2026-09-17,2026-09-18,2026-09-18,Lost,2026-09-20,Vehicle availability
+ENQ-03984,2026-07-30,M02,Bolero,Phone,Availability,2026-07-31,2026-08-01,2026-08-02,2026-08-02,Delivered,,
+ENQ-03985,2026-08-10,M02,Bolero,Phone,Space,2026-08-10,2026-08-11,2026-08-12,2026-08-12,Open,,
+ENQ-03986,2026-10-13,T02,Bolero,Walk-in,Running cost,2026-10-14,,,,Open,,
+ENQ-03987,2026-10-22,M01,Bolero,Digital,Space,2026-10-22,2026-10-22,,2026-10-23,Delivered,,
+ENQ-03988,2026-10-11,M01,Bolero,Digital,Space,2026-10-11,2026-10-11,,2026-10-12,Delivered,,
+ENQ-03989,2026-10-13,M02,Bolero,Walk-in,Availability,2026-10-13,2026-10-14,,2026-10-15,Delivered,,
+ENQ-03990,2026-08-01,M02,Bolero,Digital,Running cost,2026-08-02,2026-08-03,2026-08-04,2026-08-04,Delivered,,
+ENQ-03991,2026-09-24,M01,Bolero,Event,Features,2026-09-24,2026-09-25,,2026-09-26,Lost,2026-09-30,No reason recorded
+ENQ-03992,2026-09-12,M02,Bolero,Phone,Space,2026-09-13,2026-09-13,2026-09-14,2026-09-14,Delivered,,
+ENQ-03993,2026-09-04,M02,Bolero,Digital,Availability,2026-09-04,,,,Open,,
+ENQ-03994,2026-10-12,T02,Bolero,Digital,Availability,2026-10-12,2026-10-12,,,Lost,2026-10-26,No reason recorded
+ENQ-03995,2026-08-28,M01,Bolero,Referral,Availability,2026-08-29,2026-08-29,2026-08-30,,Lost,2026-09-16,Alternative offer
+ENQ-03996,2026-08-23,T01,Bolero,Phone,Running cost,2026-08-24,2026-08-25,2026-08-26,2026-08-26,Cancelled,,
+ENQ-03997,2026-08-09,T02,Bolero,Event,Features,2026-08-09,,,,Lost,2026-08-13,Postponed purchase
+ENQ-03998,2026-08-04,M02,Bolero,Event,Features,2026-08-04,2026-08-05,2026-08-06,2026-08-06,Lost,2026-08-12,Alternative offer
+ENQ-03999,2026-10-23,T01,Bolero,Walk-in,Running cost,2026-10-23,2026-10-24,2026-10-25,,Open,,
+ENQ-04000,2026-10-10,T01,Bolero,Digital,Monthly payment,2026-10-10,2026-10-11,2026-10-12,2026-10-12,Open,,
+ENQ-04001,2026-10-09,T02,Bolero,Walk-in,Features,2026-10-09,2026-10-09,2026-10-10,2026-10-10,Open,,
+ENQ-04002,2026-08-12,T01,Bolero,Walk-in,Space,2026-08-13,,,,Open,,
+ENQ-04003,2026-09-26,M01,Bolero,Phone,Space,,,,,Lost,2026-10-17,No reason recorded
+ENQ-04004,2026-10-28,M02,Bolero,Walk-in,Features,2026-10-29,2026-10-29,,2026-10-30,Open,,
+ENQ-04005,2026-10-13,T01,Bolero,Digital,Running cost,2026-10-13,2026-10-13,,2026-10-14,Open,,
+ENQ-04006,2026-10-12,M02,Bolero,Digital,Monthly payment,2026-10-12,2026-10-12,2026-10-13,2026-10-13,Cancelled,,
+ENQ-04007,2026-09-05,M02,Bolero,Digital,Availability,2026-09-05,2026-09-06,2026-09-07,2026-09-07,Lost,2026-09-15,No reason recorded
+ENQ-04008,2026-09-23,M02,Bolero,Referral,Features,2026-09-24,2026-09-25,,2026-09-26,Delivered,,
+ENQ-04009,2026-10-03,T02,Bolero,Referral,Monthly payment,2026-10-03,2026-10-04,2026-10-05,2026-10-05,Lost,2026-10-11,Timing
+ENQ-04010,2026-08-24,M01,Bolero,Walk-in,Availability,2026-08-24,2026-08-24,2026-08-25,2026-08-25,Open,,
+ENQ-04011,2026-10-29,M02,Bolero,Phone,Monthly payment,2026-10-30,,,,Lost,2026-11-18,Postponed purchase
+ENQ-04012,2026-10-30,T02,Bolero,Phone,Features,2026-10-30,2026-10-30,2026-10-31,,Lost,2026-11-08,No reason recorded
+ENQ-04013,2026-08-15,M01,Bolero,Digital,Monthly payment,2026-08-15,,,,Lost,2026-08-28,Postponed purchase
+ENQ-04014,2026-09-12,T01,Bolero,Event,Monthly payment,2026-09-12,2026-09-12,2026-09-13,2026-09-13,Lost,2026-09-23,Vehicle availability
+ENQ-04015,2026-09-07,M02,Bolero,Phone,Running cost,2026-09-07,,,,Lost,2026-09-20,Postponed purchase
+ENQ-04016,2026-08-13,T01,Bolero,Walk-in,Monthly payment,,,,,Lost,2026-08-21,No reason recorded
+ENQ-04017,2026-09-17,M01,Bolero,Referral,Running cost,2026-09-18,2026-09-19,2026-09-20,2026-09-20,Delivered,,
+ENQ-04018,2026-10-25,T01,Bolero,Event,Space,2026-10-26,2026-10-27,2026-10-28,2026-10-28,Lost,2026-11-03,Alternative offer
+ENQ-04019,2026-10-24,M02,Bolero,Referral,Space,2026-10-25,2026-10-26,,2026-10-27,Delivered,,
+ENQ-04020,2026-08-26,M02,Bolero,Event,Running cost,2026-08-27,2026-08-28,2026-08-29,2026-08-29,Open,,
+ENQ-04021,2026-09-16,M02,Bolero,Digital,Monthly payment,2026-09-17,,,,Lost,2026-10-04,No reason recorded
+ENQ-04022,2026-10-01,M01,Bolero,Digital,Availability,2026-10-02,2026-10-02,,2026-10-03,Open,,
+ENQ-04023,2026-09-24,T01,Bolero,Referral,Features,2026-09-24,2026-09-24,2026-09-25,,Open,,
+ENQ-04024,2026-08-03,M02,Bolero,Referral,Monthly payment,2026-08-04,2026-08-04,2026-08-05,2026-08-05,Open,,
+ENQ-04025,2026-09-27,M02,Bolero,Digital,Monthly payment,2026-09-27,2026-09-28,2026-09-29,,Lost,2026-10-10,Timing
+ENQ-04026,2026-08-26,M01,Bolero,Digital,Space,2026-08-26,2026-08-27,,2026-08-28,Lost,2026-09-11,Vehicle availability
+ENQ-04027,2026-10-16,T01,Bolero,Phone,Running cost,,,,,Lost,2026-10-24,No reason recorded
+ENQ-04028,2026-09-25,T01,Bolero,Digital,Monthly payment,2026-09-26,,,,Open,,
+ENQ-04029,2026-09-01,M02,Bolero,Walk-in,Space,2026-09-02,2026-09-03,,2026-09-04,Delivered,,
+ENQ-04030,2026-10-01,T01,Bolero,Event,Features,2026-10-02,,,,Lost,2026-10-21,Postponed purchase
+ENQ-04031,2026-09-13,T01,Bolero,Phone,Availability,2026-09-13,2026-09-13,2026-09-14,2026-09-14,Open,,
+ENQ-04032,2026-10-08,T02,Bolero,Digital,Running cost,2026-10-09,2026-10-10,2026-10-11,2026-10-11,Lost,2026-10-13,Timing
+ENQ-04033,2026-08-30,M02,Bolero,Digital,Space,2026-08-31,2026-08-31,2026-09-01,2026-09-01,Lost,2026-09-15,Vehicle availability
+ENQ-04034,2026-08-18,M01,Bolero,Referral,Space,2026-08-18,2026-08-19,2026-08-20,2026-08-20,Cancelled,,
+ENQ-04035,2026-08-27,M01,Bolero,Event,Space,2026-08-27,2026-08-27,,2026-08-28,Lost,2026-09-10,Monthly payment
+ENQ-04036,2026-08-12,T01,Bolero,Phone,Running cost,2026-08-13,2026-08-14,2026-08-15,2026-08-15,Lost,2026-08-19,No reason recorded
+ENQ-04037,2026-09-01,T01,Bolero,Phone,Features,2026-09-02,2026-09-03,,,Open,,
+ENQ-04038,2026-09-11,M02,Bolero,Digital,Running cost,2026-09-11,2026-09-11,2026-09-12,2026-09-12,Open,,
+ENQ-04039,2026-08-16,M02,Bolero,Phone,Running cost,2026-08-17,,,,Lost,2026-09-03,No reason recorded
+ENQ-04040,2026-08-22,T02,Bolero,Event,Running cost,2026-08-22,2026-08-23,2026-08-24,2026-08-24,Booked,,
+ENQ-04041,2026-09-19,M02,Bolero,Digital,Running cost,2026-09-20,,,,Lost,2026-10-05,Postponed purchase
+ENQ-04042,2026-09-05,T01,Bolero,Digital,Monthly payment,2026-09-06,,,,Lost,2026-09-25,No reason recorded
+ENQ-04043,2026-09-26,M01,Bolero,Walk-in,Features,2026-09-26,2026-09-26,2026-09-27,2026-09-27,Booked,,
+ENQ-04044,2026-09-13,T01,Bolero,Phone,Features,2026-09-14,,,,Open,,
+ENQ-04045,2026-08-29,T02,Bolero,Phone,Running cost,2026-08-29,2026-08-29,2026-08-30,2026-08-30,Cancelled,,
+ENQ-04046,2026-08-22,T01,Bolero,Phone,Features,2026-08-22,2026-08-22,2026-08-23,2026-08-23,Delivered,,
+ENQ-04047,2026-08-20,M02,Bolero,Referral,Features,,,,,Open,,
+ENQ-04048,2026-08-24,M02,Bolero,Walk-in,Monthly payment,2026-08-25,2026-08-26,2026-08-27,,Open,,
+ENQ-04049,2026-08-23,T01,Bolero,Referral,Running cost,2026-08-24,2026-08-24,2026-08-25,2026-08-25,Delivered,,
+ENQ-04050,2026-10-19,M01,Bolero,Phone,Space,2026-10-19,2026-10-20,2026-10-21,,Open,,
+ENQ-04051,2026-10-25,M01,Bolero,Referral,Space,2026-10-26,2026-10-26,2026-10-27,2026-10-27,Lost,2026-11-11,Alternative offer
+ENQ-04052,2026-10-28,M02,Bolero,Phone,Availability,,,,,Lost,2026-11-18,No reason recorded
+ENQ-04053,2026-10-11,M01,Bolero,Digital,Availability,,,,,Open,,
+ENQ-04054,2026-10-04,T02,Bolero,Digital,Availability,2026-10-05,2026-10-06,,2026-10-07,Booked,,
+ENQ-04055,2026-09-10,T01,Bolero,Digital,Monthly payment,2026-09-10,2026-09-10,2026-09-11,2026-09-11,Lost,2026-09-30,Alternative offer
+ENQ-04056,2026-08-17,T01,Bolero,Walk-in,Running cost,2026-08-17,2026-08-17,,2026-08-18,Open,,
+ENQ-04057,2026-08-16,M02,Bolero,Event,Running cost,2026-08-17,,,,Lost,2026-08-28,No reason recorded
+ENQ-04058,2026-08-02,M02,Bolero,Event,Features,2026-08-02,,,,Lost,2026-08-16,No reason recorded
+ENQ-04059,2026-09-25,T02,Bolero,Event,Running cost,2026-09-25,2026-09-25,2026-09-26,,Lost,2026-10-06,Monthly payment
+ENQ-04060,2026-10-26,T02,Bolero,Event,Running cost,2026-10-26,2026-10-26,2026-10-27,,Open,,
+ENQ-04061,2026-08-28,T01,Bolero,Digital,Running cost,2026-08-29,2026-08-29,2026-08-30,2026-08-30,Lost,2026-09-08,Timing
+ENQ-04062,2026-10-18,M01,Bolero,Digital,Space,2026-10-18,2026-10-19,2026-10-20,2026-10-20,Open,,
+ENQ-04063,2026-08-25,T01,Bolero,Digital,Availability,2026-08-26,,,,Open,,
+ENQ-04064,2026-08-02,T01,Bolero,Digital,Running cost,2026-08-02,2026-08-03,2026-08-04,2026-08-04,Lost,2026-08-20,Alternative offer
+ENQ-04065,2026-08-21,T02,Bolero,Digital,Monthly payment,2026-08-22,2026-08-22,2026-08-23,2026-08-23,Lost,2026-08-27,Timing
+ENQ-04066,2026-09-05,M02,Bolero,Referral,Features,2026-09-05,2026-09-05,,2026-09-06,Lost,2026-09-12,Monthly payment
+ENQ-04067,2026-09-14,T01,Bolero,Phone,Features,2026-09-15,2026-09-15,,,Lost,2026-09-22,Monthly payment
+ENQ-04068,2026-10-15,T02,Bolero,Walk-in,Running cost,2026-10-16,2026-10-16,,,Lost,2026-10-21,Alternative offer
+ENQ-04069,2026-09-02,T01,Bolero,Phone,Features,2026-09-02,2026-09-02,2026-09-03,2026-09-03,Cancelled,,
+ENQ-04070,2026-08-24,M02,Bolero,Digital,Running cost,2026-08-25,2026-08-26,2026-08-27,2026-08-27,Lost,2026-09-05,Alternative offer
+ENQ-04071,2026-10-02,M01,Bolero,Digital,Monthly payment,2026-10-02,2026-10-02,2026-10-03,2026-10-03,Lost,2026-10-19,Alternative offer
+ENQ-04072,2026-09-12,T01,Bolero,Digital,Space,2026-09-12,2026-09-13,,2026-09-14,Cancelled,,
+ENQ-04073,2026-10-01,M02,Bolero,Digital,Monthly payment,,,,,Lost,2026-10-21,No reason recorded
+ENQ-04074,2026-10-30,M01,Bolero,Digital,Features,2026-10-31,2026-11-01,2026-11-02,2026-11-02,Open,,
+ENQ-04075,2026-10-20,T02,Bolero,Referral,Monthly payment,2026-10-21,2026-10-22,2026-10-23,2026-10-23,Delivered,,
+ENQ-04076,2026-07-31,M01,Bolero,Event,Monthly payment,2026-07-31,2026-08-01,,2026-08-02,Delivered,,
+ENQ-04077,2026-10-15,M01,Bolero,Event,Space,2026-10-16,2026-10-17,2026-10-18,2026-10-18,Lost,2026-10-21,Alternative offer
+ENQ-04078,2026-08-29,T01,Bolero,Digital,Running cost,2026-08-30,,,,Lost,2026-09-18,Postponed purchase
+ENQ-04079,2026-10-11,T01,Bolero,Digital,Features,,,,,Lost,2026-10-29,No reason recorded
+ENQ-04080,2026-08-30,M02,Bolero,Event,Monthly payment,2026-08-30,,,,Lost,2026-09-03,No reason recorded
+ENQ-04081,2026-10-01,T01,Bolero,Referral,Running cost,2026-10-02,2026-10-02,2026-10-03,2026-10-03,Delivered,,
+ENQ-04082,2026-08-18,M02,Bolero,Event,Running cost,2026-08-18,2026-08-19,,2026-08-20,Cancelled,,
+ENQ-04083,2026-09-25,M01,Bolero,Digital,Running cost,2026-09-26,2026-09-26,2026-09-27,2026-09-27,Lost,2026-10-10,Monthly payment
+ENQ-04084,2026-10-02,T01,Bolero,Phone,Running cost,2026-10-02,2026-10-03,,2026-10-04,Lost,2026-10-16,Vehicle availability
+ENQ-04085,2026-08-17,M01,Bolero,Event,Space,2026-08-18,2026-08-18,2026-08-19,2026-08-19,Delivered,,
+ENQ-04086,2026-09-08,M01,Bolero,Digital,Features,2026-09-09,2026-09-10,2026-09-11,2026-09-11,Delivered,,
+ENQ-04087,2026-08-30,T02,Bolero,Walk-in,Availability,2026-08-31,2026-09-01,2026-09-02,,Open,,
+ENQ-04088,2026-09-20,T02,Bolero,Walk-in,Availability,,,,,Lost,2026-10-11,No reason recorded
+ENQ-04089,2026-08-24,M02,Bolero,Phone,Monthly payment,2026-08-24,2026-08-25,2026-08-26,2026-08-26,Open,,
+ENQ-04090,2026-08-01,M01,Bolero,Digital,Space,2026-08-02,2026-08-03,2026-08-04,,Open,,
+ENQ-04091,2026-08-17,M02,Bolero,Phone,Running cost,2026-08-18,2026-08-18,2026-08-19,2026-08-19,Open,,
+ENQ-04092,2026-09-20,M02,Bolero,Event,Availability,2026-09-20,2026-09-20,2026-09-21,2026-09-21,Delivered,,
+ENQ-04093,2026-10-09,M02,Bolero,Referral,Running cost,2026-10-09,2026-10-10,,2026-10-11,Delivered,,
+ENQ-04094,2026-09-14,M02,Bolero,Digital,Availability,2026-09-14,2026-09-15,2026-09-16,2026-09-16,Open,,
+ENQ-04095,2026-08-03,T02,Bolero,Phone,Space,2026-08-04,2026-08-05,2026-08-06,2026-08-06,Lost,2026-08-24,Monthly payment
+ENQ-04096,2026-10-14,M01,Bolero,Walk-in,Space,,,,,Lost,2026-10-22,No reason recorded
+ENQ-04097,2026-09-17,T02,Bolero,Event,Running cost,2026-09-17,2026-09-18,2026-09-19,2026-09-19,Delivered,,
+ENQ-04098,2026-09-28,T01,Bolero,Digital,Monthly payment,2026-09-28,2026-09-28,2026-09-29,2026-09-29,Cancelled,,
+ENQ-04099,2026-10-23,M01,Bolero,Event,Space,2026-10-23,2026-10-24,2026-10-25,2026-10-25,Delivered,,
+ENQ-04100,2026-09-14,M02,Bolero,Phone,Monthly payment,2026-09-15,,,,Lost,2026-10-03,Postponed purchase
+ENQ-04101,2026-08-07,M01,Bolero,Digital,Monthly payment,2026-08-07,2026-08-08,,2026-08-09,Delivered,,
+ENQ-04102,2026-10-27,T02,Bolero,Phone,Space,2026-10-28,2026-10-29,2026-10-30,2026-10-30,Lost,2026-11-11,Vehicle availability
+ENQ-04103,2026-09-24,T02,Bolero,Event,Availability,2026-09-24,2026-09-25,2026-09-26,2026-09-26,Lost,2026-09-29,Vehicle availability
+ENQ-04104,2026-10-09,M01,Bolero,Digital,Space,2026-10-10,,,,Open,,
+ENQ-04105,2026-08-17,T01,Bolero,Referral,Features,2026-08-18,2026-08-18,2026-08-19,2026-08-19,Lost,2026-09-06,Timing
+ENQ-04106,2026-09-08,T02,Bolero,Walk-in,Running cost,2026-09-08,2026-09-09,2026-09-10,2026-09-10,Delivered,,
+ENQ-04107,2026-08-27,M01,Bolero,Phone,Monthly payment,,,,,Lost,2026-09-03,No reason recorded
+ENQ-04108,2026-10-09,T02,Bolero,Event,Monthly payment,2026-10-10,2026-10-11,,2026-10-12,Delivered,,
+ENQ-04109,2026-10-03,T01,Bolero,Digital,Availability,2026-10-03,2026-10-04,2026-10-05,2026-10-05,Delivered,,
+ENQ-04110,2026-09-09,T02,Bolero,Digital,Running cost,,,,,Open,,
+ENQ-04111,2026-09-30,M02,Bolero,Phone,Monthly payment,2026-09-30,2026-09-30,2026-10-01,,Lost,2026-10-08,Vehicle availability
+ENQ-04112,2026-09-09,T02,Bolero,Digital,Availability,2026-09-09,2026-09-09,,2026-09-10,Lost,2026-09-18,Timing
+ENQ-04113,2026-10-28,T02,Bolero,Digital,Space,2026-10-28,,,,Lost,2026-11-17,Postponed purchase
+ENQ-04114,2026-08-20,M02,Bolero,Referral,Monthly payment,2026-08-20,2026-08-21,2026-08-22,2026-08-22,Open,,
+ENQ-04115,2026-09-12,T01,Bolero,Digital,Running cost,2026-09-13,2026-09-14,2026-09-15,2026-09-15,Delivered,,
+ENQ-04116,2026-10-09,T02,Bolero,Digital,Monthly payment,,,,,Lost,2026-10-30,No reason recorded
+ENQ-04117,2026-10-12,M02,Bolero,Digital,Features,2026-10-13,,,,Lost,2026-10-26,Postponed purchase
+ENQ-04118,2026-08-07,M01,Bolero,Phone,Features,2026-08-08,,,,Lost,2026-08-21,Postponed purchase
+ENQ-04119,2026-10-17,T01,Bolero,Digital,Space,,,,,Open,,
+ENQ-04120,2026-08-13,M01,Bolero,Digital,Running cost,2026-08-13,2026-08-13,,2026-08-14,Open,,
+ENQ-04121,2026-10-06,M01,Bolero,Digital,Space,2026-10-07,,,,Lost,2026-10-13,Postponed purchase
+ENQ-04122,2026-09-21,T01,Bolero,Phone,Space,2026-09-21,2026-09-22,,2026-09-23,Lost,2026-09-25,Timing
+ENQ-04123,2026-09-10,M01,Bolero,Phone,Running cost,2026-09-10,2026-09-10,2026-09-11,2026-09-11,Delivered,,
+ENQ-04124,2026-10-13,T02,Bolero,Phone,Monthly payment,2026-10-14,2026-10-14,2026-10-15,2026-10-15,Delivered,,
+ENQ-04125,2026-10-28,M01,Bolero,Digital,Running cost,2026-10-29,2026-10-29,2026-10-30,,Lost,2026-11-17,Monthly payment
+ENQ-04126,2026-08-08,M01,Bolero,Event,Space,2026-08-09,2026-08-09,2026-08-10,2026-08-10,Delivered,,
+ENQ-04127,2026-10-03,T02,Bolero,Phone,Running cost,2026-10-04,2026-10-04,2026-10-05,2026-10-05,Delivered,,
+ENQ-04128,2026-10-02,T01,Bolero,Digital,Running cost,2026-10-02,2026-10-03,2026-10-04,2026-10-04,Lost,2026-10-21,Monthly payment
+ENQ-04129,2026-10-10,T01,Bolero,Referral,Space,2026-10-11,2026-10-11,2026-10-12,2026-10-12,Delivered,,
+ENQ-04130,2026-08-20,M02,Bolero,Phone,Features,2026-08-20,2026-08-20,2026-08-21,2026-08-21,Lost,2026-08-25,Vehicle availability
+ENQ-04131,2026-10-04,T01,Bolero,Phone,Availability,2026-10-05,2026-10-05,2026-10-06,2026-10-06,Cancelled,,
+ENQ-04132,2026-09-01,T01,Bolero,Walk-in,Features,2026-09-01,2026-09-02,2026-09-03,2026-09-03,Lost,2026-09-13,No reason recorded
+ENQ-04133,2026-10-01,T01,Bolero,Referral,Features,2026-10-02,2026-10-03,2026-10-04,2026-10-04,Lost,2026-10-21,Monthly payment
+ENQ-04134,2026-10-18,T01,Bolero,Event,Availability,2026-10-19,2026-10-19,,2026-10-20,Open,,
+ENQ-04135,2026-09-17,T02,Bolero,Digital,Space,2026-09-17,2026-09-18,,2026-09-19,Delivered,,
+ENQ-04136,2026-10-18,M01,Bolero,Walk-in,Running cost,,,,,Lost,2026-11-07,No reason recorded
+ENQ-04137,2026-10-05,T01,Bolero,Event,Monthly payment,2026-10-05,2026-10-05,,2026-10-06,Delivered,,
+ENQ-04138,2026-09-01,T01,Bolero,Digital,Features,2026-09-02,2026-09-02,2026-09-03,2026-09-03,Open,,
+ENQ-04139,2026-09-05,T02,Bolero,Referral,Space,2026-09-05,2026-09-05,2026-09-06,2026-09-06,Lost,2026-09-13,Vehicle availability
+ENQ-04140,2026-08-03,T02,Bolero,Event,Monthly payment,,,,,Lost,2026-08-20,No reason recorded
+ENQ-04141,2026-08-31,M01,Bolero,Digital,Features,2026-08-31,2026-08-31,2026-09-01,2026-09-01,Booked,,
+ENQ-04142,2026-09-05,T02,Bolero,Referral,Running cost,2026-09-05,2026-09-05,2026-09-06,2026-09-06,Booked,,
+ENQ-04143,2026-07-29,T01,Bolero,Referral,Space,2026-07-29,2026-07-30,2026-07-31,2026-07-31,Delivered,,
+ENQ-04144,2026-08-24,M01,Bolero,Referral,Availability,2026-08-24,2026-08-25,,2026-08-26,Lost,2026-09-05,Vehicle availability
+ENQ-04145,2026-09-05,T01,Bolero,Phone,Availability,2026-09-06,2026-09-07,2026-09-08,2026-09-08,Cancelled,,
+ENQ-04146,2026-08-03,T01,Bolero,Phone,Space,,,,,Lost,2026-08-11,No reason recorded
+ENQ-04147,2026-10-29,M01,Bolero,Phone,Features,2026-10-29,2026-10-30,2026-10-31,2026-10-31,Delivered,,
+ENQ-04148,2026-08-25,T02,Bolero,Walk-in,Monthly payment,2026-08-25,2026-08-25,2026-08-26,2026-08-26,Lost,2026-09-12,Alternative offer
+ENQ-04149,2026-09-25,M02,Bolero,Digital,Monthly payment,2026-09-25,2026-09-26,,2026-09-27,Open,,
+ENQ-04150,2026-08-08,M02,Bolero,Phone,Space,2026-08-08,2026-08-08,2026-08-09,2026-08-09,Delivered,,
+ENQ-04151,2026-09-04,M01,Bolero,Phone,Monthly payment,2026-09-04,2026-09-04,2026-09-05,2026-09-05,Lost,2026-09-21,Timing
+ENQ-04152,2026-09-27,M01,Bolero,Phone,Space,2026-09-28,2026-09-28,2026-09-29,,Lost,2026-10-18,Alternative offer
+ENQ-04153,2026-08-23,M02,Bolero,Event,Running cost,2026-08-24,,,,Lost,2026-09-07,No reason recorded
+ENQ-04154,2026-09-21,M02,Bolero,Walk-in,Features,2026-09-22,2026-09-22,2026-09-23,2026-09-23,Delivered,,
+ENQ-04155,2026-10-22,M02,Bolero,Digital,Monthly payment,2026-10-23,2026-10-23,,2026-10-24,Lost,2026-11-06,Monthly payment
+ENQ-04156,2026-08-19,M02,Bolero,Referral,Features,2026-08-20,2026-08-20,2026-08-21,2026-08-21,Lost,2026-09-05,Timing
+ENQ-04157,2026-09-19,M01,Bolero,Referral,Monthly payment,2026-09-19,2026-09-19,2026-09-20,2026-09-20,Lost,2026-10-04,No reason recorded
+ENQ-04158,2026-07-05,M02,Bolero,Walk-in,Space,2026-07-06,2026-07-06,,2026-07-07,Delivered,,
+ENQ-04159,2026-10-06,M01,Bolero,Digital,Features,2026-10-07,2026-10-08,,,Open,,
+ENQ-04160,2026-08-10,M01,Bolero,Event,Features,2026-08-11,2026-08-12,2026-08-13,2026-08-13,Lost,2026-08-30,Alternative offer
+ENQ-04161,2026-08-02,T02,Bolero,Phone,Space,2026-08-02,2026-08-03,,,Lost,2026-08-23,Alternative offer
+ENQ-04162,2026-09-14,T01,Bolero,Digital,Running cost,2026-09-14,2026-09-15,2026-09-16,,Lost,2026-09-23,No reason recorded
+ENQ-04163,2026-08-13,M01,Bolero,Event,Availability,2026-08-14,2026-08-15,2026-08-16,2026-08-16,Lost,2026-08-31,No reason recorded
+ENQ-04164,2026-10-27,M01,Bolero,Referral,Features,2026-10-28,2026-10-29,,2026-10-30,Delivered,,
+ENQ-04165,2026-09-18,T02,Bolero,Digital,Features,2026-09-19,2026-09-20,2026-09-21,,Lost,2026-09-28,Timing
+ENQ-04166,2026-08-29,M02,Bolero,Walk-in,Monthly payment,2026-08-29,,,,Lost,2026-09-17,Postponed purchase
+ENQ-04167,2026-10-27,M01,Bolero,Referral,Space,,,,,Open,,
+ENQ-04168,2026-10-19,M02,Bolero,Digital,Features,2026-10-19,2026-10-20,2026-10-21,2026-10-21,Lost,2026-11-07,Timing
+ENQ-04169,2026-08-05,T01,Bolero,Digital,Availability,2026-08-06,2026-08-07,2026-08-08,2026-08-08,Delivered,,
+ENQ-04170,2026-08-31,T01,Bolero,Event,Space,2026-08-31,2026-08-31,2026-09-01,,Lost,2026-09-15,No reason recorded
+ENQ-04171,2026-10-31,M02,Bolero,Digital,Running cost,2026-11-01,,,,Open,,
+ENQ-04172,2026-09-30,T01,Bolero,Phone,Running cost,2026-09-30,2026-09-30,,2026-10-01,Lost,2026-10-18,Monthly payment
+ENQ-04173,2026-08-10,M01,Bolero,Walk-in,Space,2026-08-10,2026-08-11,,2026-08-12,Delivered,,
+ENQ-04174,2026-09-21,T02,Bolero,Event,Monthly payment,2026-09-21,2026-09-22,2026-09-23,2026-09-23,Lost,2026-10-06,Monthly payment
+ENQ-04175,2026-07-07,M01,Bolero,Phone,Features,2026-07-08,2026-07-09,2026-07-10,2026-07-10,Delivered,,
+ENQ-04176,2026-09-11,M01,Bolero,Referral,Monthly payment,2026-09-12,2026-09-13,2026-09-14,2026-09-14,Lost,2026-09-27,Vehicle availability
+ENQ-04177,2026-09-18,T01,Bolero,Event,Availability,2026-09-19,2026-09-20,2026-09-21,2026-09-21,Lost,2026-09-28,Timing
+ENQ-04178,2026-08-01,M01,Bolero,Referral,Features,2026-08-01,2026-08-02,2026-08-03,2026-08-03,Lost,2026-08-13,Vehicle availability
+ENQ-04179,2026-08-26,T01,Bolero,Walk-in,Running cost,2026-08-26,2026-08-27,2026-08-28,2026-08-28,Delivered,,
+ENQ-04180,2026-09-16,M02,Bolero,Phone,Monthly payment,2026-09-16,2026-09-16,2026-09-17,,Open,,
+ENQ-04181,2026-09-29,M01,Bolero,Digital,Availability,2026-09-29,2026-09-29,2026-09-30,2026-09-30,Cancelled,,
+ENQ-04182,2026-10-08,M01,Bolero,Event,Running cost,2026-10-08,2026-10-09,2026-10-10,2026-10-10,Delivered,,
+ENQ-04183,2026-10-22,M01,Bolero,Digital,Space,2026-10-22,,,,Lost,2026-11-01,Postponed purchase
+ENQ-04184,2026-08-18,T02,Bolero,Digital,Monthly payment,2026-08-18,2026-08-19,2026-08-20,2026-08-20,Lost,2026-08-26,Monthly payment
+ENQ-04185,2026-08-14,M02,Bolero,Walk-in,Running cost,,,,,Lost,2026-08-27,No reason recorded
+ENQ-04186,2026-10-13,T01,Bolero,Referral,Space,2026-10-14,2026-10-14,2026-10-15,2026-10-15,Delivered,,
+ENQ-04187,2026-08-08,T01,Bolero,Referral,Availability,,,,,Lost,2026-08-23,No reason recorded
+ENQ-04188,2026-09-09,T01,Bolero,Digital,Availability,2026-09-10,,,,Lost,2026-09-25,Postponed purchase
+ENQ-04189,2026-09-09,T01,Bolero,Phone,Space,2026-09-09,2026-09-09,2026-09-10,2026-09-10,Lost,2026-09-13,Alternative offer
+ENQ-04190,2026-08-09,T01,Bolero,Digital,Monthly payment,2026-08-09,2026-08-09,2026-08-10,2026-08-10,Lost,2026-08-23,Alternative offer
+ENQ-04191,2026-08-30,M01,Bolero,Event,Features,2026-08-30,2026-08-30,2026-08-31,,Open,,
+ENQ-04192,2026-09-18,M02,Bolero,Phone,Availability,2026-09-18,2026-09-19,,2026-09-20,Open,,
+ENQ-04193,2026-09-29,M02,Bolero,Digital,Running cost,2026-09-29,2026-09-30,2026-10-01,,Lost,2026-10-13,Timing
+ENQ-04194,2026-09-06,M01,Bolero,Digital,Space,2026-09-07,,,,Lost,2026-09-10,No reason recorded
+ENQ-04195,2026-10-23,M02,Bolero,Referral,Running cost,2026-10-23,2026-10-24,2026-10-25,2026-10-25,Lost,2026-11-06,No reason recorded
+ENQ-04196,2026-08-04,M02,Bolero,Referral,Monthly payment,2026-08-05,2026-08-06,2026-08-07,2026-08-07,Lost,2026-08-12,Vehicle availability
+ENQ-04197,2026-09-15,T01,Bolero,Event,Space,2026-09-16,2026-09-16,,2026-09-17,Lost,2026-10-02,Timing
+ENQ-04198,2026-09-14,M01,Bolero,Referral,Availability,2026-09-14,2026-09-14,2026-09-15,2026-09-15,Delivered,,
+ENQ-04199,2026-08-07,T01,Bolero,Digital,Features,2026-08-08,2026-08-08,2026-08-09,,Lost,2026-08-27,Vehicle availability
+ENQ-04200,2026-09-06,M02,Bolero,Digital,Space,2026-09-06,2026-09-06,2026-09-07,,Open,,
+ENQ-04201,2026-10-10,M02,Bolero,Walk-in,Monthly payment,2026-10-10,2026-10-10,2026-10-11,2026-10-11,Cancelled,,
+ENQ-04202,2026-09-02,T02,Bolero,Digital,Space,2026-09-03,2026-09-03,2026-09-04,2026-09-04,Delivered,,
+ENQ-04203,2026-10-01,M01,Bolero,Digital,Space,2026-10-01,2026-10-02,,,Open,,
+ENQ-04204,2026-08-10,T02,Bolero,Digital,Availability,2026-08-10,2026-08-11,2026-08-12,2026-08-12,Open,,
+ENQ-04205,2026-10-06,T01,Bolero,Digital,Availability,,,,,Lost,2026-10-13,No reason recorded
+ENQ-04206,2026-10-11,M01,Bolero,Digital,Space,2026-10-11,2026-10-11,2026-10-12,2026-10-12,Lost,2026-10-26,Monthly payment
+ENQ-04207,2026-09-23,T01,Bolero,Referral,Availability,2026-09-24,2026-09-25,2026-09-26,2026-09-26,Cancelled,,
+ENQ-04208,2026-10-01,T01,Bolero,Referral,Monthly payment,2026-10-01,2026-10-01,,,Open,,
+ENQ-04209,2026-10-16,T02,Bolero,Event,Running cost,2026-10-17,2026-10-17,2026-10-18,,Lost,2026-10-26,Vehicle availability
+ENQ-04210,2026-10-09,T01,Bolero,Digital,Features,2026-10-10,,,,Open,,
+ENQ-04211,2026-09-17,M02,Bolero,Digital,Monthly payment,2026-09-17,2026-09-17,2026-09-18,2026-09-18,Booked,,
+ENQ-04212,2026-10-16,M01,Bolero,Digital,Availability,2026-10-16,2026-10-17,,2026-10-18,Lost,2026-11-04,Vehicle availability
+ENQ-04213,2026-10-30,M02,Bolero,Walk-in,Availability,,,,,Lost,2026-11-04,No reason recorded
+ENQ-04214,2026-08-15,T02,Bolero,Digital,Availability,2026-08-15,2026-08-15,,2026-08-16,Delivered,,
+ENQ-04215,2026-08-30,M01,Bolero,Walk-in,Running cost,,,,,Lost,2026-09-17,No reason recorded
+ENQ-04216,2026-08-20,T02,Bolero,Phone,Monthly payment,2026-08-21,2026-08-22,,,Open,,
+ENQ-04217,2026-10-09,T02,Bolero,Referral,Availability,2026-10-09,2026-10-09,2026-10-10,2026-10-10,Lost,2026-10-25,Vehicle availability
+ENQ-04218,2026-08-07,M01,Bolero,Digital,Availability,2026-08-08,2026-08-09,2026-08-10,2026-08-10,Lost,2026-08-14,Timing
+ENQ-04219,2026-10-02,T01,Bolero,Digital,Running cost,2026-10-03,2026-10-03,2026-10-04,2026-10-04,Lost,2026-10-14,No reason recorded
+ENQ-04220,2026-09-30,M02,Bolero,Walk-in,Features,2026-09-30,2026-10-01,,2026-10-02,Open,,
+ENQ-04221,2026-08-03,M01,Bolero,Digital,Features,2026-08-03,2026-08-03,,2026-08-04,Lost,2026-08-13,Alternative offer
+ENQ-04222,2026-09-26,M01,Bolero,Event,Space,,,,,Open,,
+ENQ-04223,2026-08-25,T02,Bolero,Digital,Monthly payment,2026-08-25,2026-08-26,2026-08-27,2026-08-27,Delivered,,
+ENQ-04224,2026-10-25,T01,Bolero,Phone,Space,2026-10-25,2026-10-26,2026-10-27,2026-10-27,Delivered,,
+ENQ-04225,2026-09-09,M01,Bolero,Phone,Space,2026-09-09,2026-09-10,2026-09-11,2026-09-11,Booked,,
+ENQ-04226,2026-10-26,M01,Bolero,Referral,Running cost,2026-10-27,2026-10-27,,2026-10-28,Lost,2026-11-06,Alternative offer
+ENQ-04227,2026-08-21,M02,Bolero,Digital,Features,2026-08-22,2026-08-22,2026-08-23,,Lost,2026-09-08,Vehicle availability
+ENQ-04228,2026-10-15,T02,Bolero,Referral,Monthly payment,2026-10-16,2026-10-16,2026-10-17,2026-10-17,Delivered,,
+ENQ-04229,2026-10-16,T01,Bolero,Digital,Features,2026-10-17,,,,Lost,2026-11-06,Postponed purchase
+ENQ-04230,2026-08-14,T01,Bolero,Digital,Space,2026-08-15,2026-08-16,2026-08-17,2026-08-17,Lost,2026-09-04,Timing
+ENQ-04231,2026-09-28,T01,Bolero,Digital,Monthly payment,2026-09-28,2026-09-29,2026-09-30,2026-09-30,Lost,2026-10-02,Monthly payment
+ENQ-04232,2026-09-09,M02,Bolero,Phone,Running cost,2026-09-09,,,,Lost,2026-09-21,No reason recorded
+ENQ-04233,2026-09-01,T01,Bolero,Walk-in,Running cost,2026-09-02,2026-09-03,2026-09-04,,Lost,2026-09-05,Timing
+ENQ-04234,2026-10-18,M02,Bolero,Walk-in,Space,2026-10-19,2026-10-19,2026-10-20,2026-10-20,Delivered,,
+ENQ-04235,2026-08-28,T01,Bolero,Digital,Space,2026-08-29,2026-08-30,2026-08-31,,Lost,2026-09-17,Timing
+ENQ-04236,2026-08-26,M02,Bolero,Walk-in,Running cost,2026-08-27,2026-08-28,2026-08-29,2026-08-29,Lost,2026-09-09,Alternative offer
+ENQ-04237,2026-09-27,T02,Bolero,Digital,Monthly payment,2026-09-27,2026-09-27,2026-09-28,2026-09-28,Delivered,,
+ENQ-04238,2026-09-21,T01,Bolero,Event,Features,2026-09-21,2026-09-22,2026-09-23,2026-09-23,Delivered,,
+ENQ-04239,2026-10-04,M01,Bolero,Referral,Availability,2026-10-04,2026-10-04,2026-10-05,2026-10-05,Lost,2026-10-12,Timing
+ENQ-04240,2026-10-03,M02,Bolero,Digital,Monthly payment,2026-10-03,2026-10-04,2026-10-05,2026-10-05,Lost,2026-10-18,Timing
+ENQ-04241,2026-09-27,T01,Bolero,Referral,Space,2026-09-28,2026-09-29,2026-09-30,2026-09-30,Cancelled,,
+ENQ-04242,2026-08-04,M02,Bolero,Digital,Monthly payment,2026-08-05,2026-08-05,,,Lost,2026-08-20,Alternative offer
+ENQ-04243,2026-10-06,M02,Bolero,Event,Space,2026-10-06,2026-10-07,2026-10-08,2026-10-08,Open,,
+ENQ-04244,2026-09-22,T01,Bolero,Phone,Availability,2026-09-22,2026-09-23,2026-09-24,2026-09-24,Lost,2026-10-02,Vehicle availability
+ENQ-04245,2026-08-17,T02,Bolero,Digital,Features,,,,,Lost,2026-08-26,No reason recorded
+ENQ-04246,2026-10-31,M01,Bolero,Phone,Space,2026-11-01,,,,Lost,2026-11-14,No reason recorded
+ENQ-04247,2026-08-18,T01,Bolero,Digital,Features,2026-08-19,2026-08-19,2026-08-20,2026-08-20,Cancelled,,
+ENQ-04248,2026-09-07,M02,Bolero,Referral,Availability,2026-09-07,2026-09-08,2026-09-09,2026-09-09,Delivered,,

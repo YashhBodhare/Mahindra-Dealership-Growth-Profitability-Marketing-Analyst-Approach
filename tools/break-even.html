@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How many extra deliveries cover the cost? | Bolero case study</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap mast"><a href="../index.html" class="brand">Bolero / Marketing analyst</a>
+<a href="../index.html#tools">All demos</a></div></header>
+<main class="toolwrap"><p class="tag">Mumbai and Thane &nbsp; / &nbsp; Portfolio simulation</p>
+<h1>How many extra deliveries cover the cost?</h1>
+<p>This separate exercise starts at ₹1 lakh. The proposed search pilot has a smaller budget. Count only sales that the activity adds after allowing for displaced purchases.</p>
+<div class="tool">
+
+<div class="viz-controls">
+<label>Total extra cost (₹)<input id="cost" type="number" min="0" max="10000000" value="100000" required></label>
+<label>Contribution per vehicle (₹)<input id="unit" type="number" min="1" max="1000000" value="50000" required></label>
+<label>Additional vehicles delivered<input id="units" type="number" min="0" max="1000" step="1" value="2" required></label>
+</div>
+<div class="note" role="status" id="result"></div>
+<div class="controls"><button onclick="location.reload()">Reset</button></div>
+<p class="muted">Break-even deliveries equal total additional cost divided by contribution per unit, rounded up. This assumes a constant contribution for every additional vehicle.</p>
+<script>
+const inputs = Array.from(document.querySelectorAll('input'));
+function refresh(){
+ const out = document.getElementById('result');
+ if (!inputs.every(i=>i.checkValidity())) {out.textContent='Enter whole values within the limits. Unit contribution must be positive.';return;}
+ const [cost,unit,units]=inputs.map(i=>Number(i.value));
+ const delta=unit*units-cost;
+ out.innerHTML='<strong>Break-even volume</strong> · '+Math.ceil(cost/unit)+' vehicles<div class="big '+(delta<0?'alert':'good')+'">'+(delta<0?'−':delta>0?'+':'')+'₹'+Math.abs(delta).toLocaleString('en-IN')+'</div>Contribution after all additional costs';
+}
+inputs.forEach(i=>i.addEventListener('input',refresh));
+refresh();
+</script>
+</div>
+</main>
+<footer><div class="wrap"><span>Yash Bodhare · Offline demonstration · No data is sent</span>
+<a href="../index.html">Marketing dashboard ↑</a></div></footer>
+</body>
+</html>

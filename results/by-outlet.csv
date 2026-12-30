@@ -1,0 +1,5 @@
+outlet,leads,reached,qualified,drives,quoted,booked,delivered,cancelled,pending,received
+M01,111,98,80,57,66,28,18,4,6,21
+M02,103,97,78,57,61,22,13,5,4,16
+T01,108,98,84,63,65,30,14,11,5,19
+T02,68,59,50,38,38,18,11,1,6,14

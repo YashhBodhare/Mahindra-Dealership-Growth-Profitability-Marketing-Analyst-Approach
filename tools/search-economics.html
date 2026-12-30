@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Would paid search cover its costs? | Bolero case study</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap mast"><a href="../index.html" class="brand">Bolero / Marketing analyst</a>
+<a href="../index.html#tools">All demos</a></div></header>
+<main class="toolwrap"><p class="tag">Mumbai and Thane &nbsp; / &nbsp; Portfolio simulation</p>
+<h1>Would paid search cover its costs?</h1>
+<p>Change one assumption at a time. The hypothetical T02 test has ₹4,000 available for media, ₹10,000 in other costs and ₹50,000 contribution per additional handover. The limits are warnings. The model calculates the full scenario you enter.</p>
+<div class="tool">
+<section id="bolero-search" aria-label="Bolero paid search sensitivity calculator" class="tabular-nums">
+  <style>
+    #bolero-search{display:grid;gap:var(--font-size-base);min-width:0}
+    #bolero-search output,#bolero-search .result{font-weight:500}
+    #bolero-search .results{min-width:0;display:grid;gap:calc(var(--font-size-base)*.5)}
+  </style>
+  <div class="viz-controls">
+    <label class="form-label" for="bsc-clicks">
+      <span>Paid clicks</span><output for="bsc-clicks" id="bsc-clicks-value">200</output>
+      <input class="form-range" type="range" id="bsc-clicks" min="0" max="200" step="10" value="200">
+    </label>
+    <label class="form-label" for="bsc-cost">
+      <span>Avg. cost per click</span><output for="bsc-cost" id="bsc-cost-value">₹20</output>
+      <input class="form-range" type="range" id="bsc-cost" min="5" max="50" step="1" value="20">
+    </label>
+    <label class="form-label" for="bsc-accept">
+      <span>Clicks to enquiries</span><output for="bsc-accept" id="bsc-accept-value">5%</output>
+      <input class="form-range" type="range" id="bsc-accept" min="0" max="10" step="0.5" value="5">
+    </label>
+    <label class="form-label" for="bsc-qualify">
+      <span>Enquiries qualified</span><output for="bsc-qualify" id="bsc-qualify-value">40%</output>
+      <input class="form-range" type="range" id="bsc-qualify" min="0" max="100" step="5" value="40">
+    </label>
+    <label class="form-label" for="bsc-deliver">
+      <span>Qualified to delivered</span><output for="bsc-deliver" id="bsc-deliver-value">15%</output>
+      <input class="form-range" type="range" id="bsc-deliver" min="0" max="40" step="1" value="15">
+    </label>
+    <label class="form-label" for="bsc-lift">
+      <span>Share caused by ads</span><output for="bsc-lift" id="bsc-lift-value">50%</output>
+      <input class="form-range" type="range" id="bsc-lift" min="0" max="100" step="5" value="50">
+    </label>
+  </div>
+  <div class="results" aria-live="polite" aria-atomic="true">
+    <table class="table table-sm" aria-label="Expected outcomes and campaign costs">
+      <thead><tr><th scope="col">28-day plan</th><th class="text-end" scope="col">Expected</th></tr></thead>
+      <tbody>
+        <tr><td>Accepted enquiries</td><td class="text-end" id="bsc-a">10</td></tr>
+        <tr><td>Qualified enquiries</td><td class="text-end" id="bsc-q">4</td></tr>
+        <tr><td>Deliveries credited to ads</td><td class="text-end" id="bsc-d">0.6</td></tr>
+        <tr><td>Additional deliveries</td><td class="text-end" id="bsc-i">0.3</td></tr>
+        <tr><td>Additional contribution</td><td class="text-end" id="bsc-gross">₹15,000</td></tr>
+        <tr><td>Media cost</td><td class="text-end" id="bsc-m">₹4,000</td></tr>
+        <tr><td>Other costs</td><td class="text-end">₹10,000</td></tr>
+        <tr class="result"><td>Net contribution</td><td class="text-end" id="bsc-net">+₹1,000</td></tr>
+        <tr><td>Break-even cost per click</td><td class="text-end" id="bsc-max">₹25</td></tr>
+      </tbody>
+    </table>
+    <div id="bsc-status">Within the proposed spend and enquiry limits</div>
+  </div>
+  <script>
+    (function(){
+      const root = document.getElementById('bolero-search');
+      const el = key => root.querySelector('#bsc-' + key);
+      const fields = ['clicks','cost','accept','qualify','deliver','lift'];
+      const count = x => x > 0 && x < .0001 ? '<0.0001' : x.toLocaleString('en-IN',{maximumFractionDigits:4});
+      const money = x => (x < -.00001 ? '−' : '') + '₹' + Math.abs(x).toLocaleString('en-IN',{maximumFractionDigits:2});
+      const put = (key, value) => { el(key).textContent=value; };
+      function calculate(){
+        const [n,cpc,ar,qr,dr,inc] = fields.map((field,i) => {
+          const v = Number(el(field).value);
+          put(field+'-value', i===0 ? String(v) : i===1 ? money(v) : v+'%');
+          el(field).setAttribute('aria-valuetext',i===0 ? v+' clicks' : i===1 ? v+' rupees' : v+' percent');
+          return v;
+        });
+        const a=n*ar/100, q=a*qr/100, d=q*dr/100, i=d*inc/100;
+        const gross=i*50000, media=n*cpc, support=10000, net=gross-media-support;
+        put('a',count(a)); put('q',count(q)); put('d',count(d)); put('i',count(i));
+        put('gross',money(gross)); put('m',money(media)); put('net',(net>.00001?'+':'')+money(net));
+        put('max',!n?'No clicks':gross<support-.00001?'Costs exceed value':money(Math.max(0,(gross-support)/n)));
+        const flags=[];
+        if(n>200) flags.push('Over 200 clicks');
+        if(media>4000) flags.push('Over ₹4,000 media limit');
+        if(a>10) flags.push('Over 10 enquiry slots');
+        if(!n) flags.push('No traffic, with setup costs incurred');
+        put('status',flags.length?flags.join(' · '):'Within the proposed spend and enquiry limits');
+      }
+      fields.forEach(field=>el(field).addEventListener('input',calculate));
+      calculate();
+    })();
+  </script>
+</section>
+<div class="controls"><button onclick="location.reload()">Reset assumptions</button></div><p class="muted">The break-even bid holds click volume and response rates fixed. It does not override the media cap. A fractional delivery is an expected value.</p>
+</div>
+</main>
+<footer><div class="wrap"><span>Yash Bodhare · Offline demonstration · No data is sent</span>
+<a href="../index.html">Marketing dashboard ↑</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should this reminder go out? | Bolero case study</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap mast"><a href="../index.html" class="brand">Bolero / Marketing analyst</a>
+<a href="../index.html#tools">All demos</a></div></header>
+<main class="toolwrap"><p class="tag">Mumbai and Thane &nbsp; / &nbsp; Portfolio simulation</p>
+<h1>Should this reminder go out?</h1>
+<p>A buyer has already received a quote. Review the latest CRM state and channel permission before assigning another contact.</p>
+<div class="tool">
+<section id="bolero-quote-review" aria-label="Simulate a scheduled Bolero quote follow-up">
+  <style>
+    #bolero-quote-review {display:grid;gap:var(--font-size-base);min-width:0}
+    #bolero-quote-review .decision-detail {display:grid;gap:calc(var(--font-size-base) * .5);overflow-wrap:anywhere}
+  </style>
+  <div class="viz-controls">
+    <label class="form-label" for="bqr-record">Latest CRM record
+      <select id="bqr-record" class="form-select">
+        <option value="stale">Old quote, validity unknown</option>
+        <option value="current">Current quote, follow-up due</option>
+        <option value="reply">Buyer replied or rescheduled</option>
+        <option value="duplicate">Follow-up already completed</option>
+        <option value="booked">Booking received</option>
+        <option value="late">Delivery overdue</option>
+        <option value="dispute">Unresolved complaint</option>
+        <option value="lost">Enquiry closed as lost</option>
+        <option value="cancel">Order cancelled</option>
+        <option value="owner">Vehicle delivered</option>
+      </select>
+    </label>
+    <label class="form-label" for="bqr-access">Permission for this follow-up
+      <select id="bqr-access" class="form-select">
+        <option value="unknown">No evidence on file</option>
+        <option value="yes">Channel and purpose confirmed</option>
+        <option value="stop">Buyer opted out</option>
+      </select>
+    </label>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label" for="bqr-route">Agreed contact method
+      <select id="bqr-route" class="form-select">
+        <option value="wa">WhatsApp Business Platform</option>
+        <option value="email">Requested email</option>
+        <option value="call">Requested call</option>
+      </select>
+    </label>
+    <label class="form-label" for="bqr-window">WhatsApp reply or template
+      <select id="bqr-window" class="form-select">
+        <option value="none">Closed or unknown, no template</option>
+        <option value="within">Buyer messaged 6 hours ago</option>
+        <option value="approved">Closed, approved template fits</option>
+      </select>
+    </label>
+  </div>
+  <div aria-live="polite" aria-atomic="true" class="decision-detail">
+    <h3 id="bqr-title">Hold the follow-up</h3>
+    <table class="table table-sm" aria-label="Current decision and next action">
+      <tbody>
+        <tr><th scope="row">Owner</th><td id="bqr-owner">Sales adviser</td></tr>
+        <tr><th scope="row">Next action</th><td id="bqr-action">Verify the latest quote and whether the buyer still wants help.</td></tr>
+        <tr><th scope="row">Contact</th><td id="bqr-rule">Permission is unknown. Keep the task internal.</td></tr>
+        <tr><th scope="row">Ads</th><td>Exclude this existing enquiry from acquisition and visitor remarketing.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <script>
+    (function(){
+      const root = document.getElementById('bolero-quote-review');
+      const field = id => root.querySelector('#bqr-' + id);
+      const cases = {
+        stale:['Hold the follow-up','Sales adviser','Check quote version, expiry and current intent. Never resend an unverified price.'],
+        current:['Hold the follow-up','Sales adviser','Check the agreed time and keep a single task for the latest quote.'],
+        reply:['Cancel the scheduled reminder','Sales adviser','Read the reply. Answer the new request or use the revised time.'],
+        duplicate:['Skip the repeat','CRM operations','Retain the original event receipt. Close the duplicate.'],
+        booked:['Cancel the quote reminder','Order coordinator','Confirm the order, outstanding checks and next update.'],
+        late:['Escalate the missed handover','Outlet manager','Keep one case open. Verify the delay, assign a contact and set a time for the next update.'],
+        dispute:['Pause sales contact','Customer care','Route the issue to a named adviser. Keep the complaint open until resolved.'],
+        lost:['End the sales sequence','Sales adviser','Preserve the reason if known. Wait for a fresh request.'],
+        cancel:['Close the order journey','Order coordinator','Reconcile any outstanding refund or support need. Keep the cancellation in the record.'],
+        owner:['Move to ownership support','Service adviser','Verify handover, then check for open issues and any requested service reminder.']
+      };
+      function refresh(){
+        const stage=field('record').value;
+        const access=field('access').value;
+        const route=field('route').value;
+        const windowState=field('window').value;
+        field('window').disabled=route!=='wa';
+        let [decision,owner,action]=cases[stage];
+        let rule='This sales reminder is blocked. Check any separate service request on its own terms.';
+        if(access==='stop'){
+          rule='Cancel the queued contact and record the withdrawal. No switch to another channel.';
+          if(stage==='current'){
+            decision='Suppress the follow-up';
+            action='Remove pending sales messages and verify audience exclusions.';
+          }
+        } else if(access!=='yes'){
+          rule='No verified permission. Keep the task internal.';
+        } else if(stage==='current'){
+          if(route==='wa' && windowState==='none'){
+            rule='No free-form WhatsApp follow-up. Hold until an appropriate approved template or a new buyer message is available.';
+          } else {
+            decision='Eligible for adviser review';
+            action='Use the verified quote once at the agreed time. Stop on reply or a change of status.';
+            if(route==='call') rule='Call once at the requested time after applicable calling checks.';
+            else if(route==='email') rule='Use the confirmed email address and a secure quote link.';
+            else if(windowState==='within') rule='Reply to the current request within the open 24-hour window.';
+            else rule='Use only the approved WhatsApp template for this purpose and language.';
+          }
+        }
+        field('title').textContent=decision;
+        field('owner').textContent=owner;
+        field('action').textContent=action;
+        field('rule').textContent=rule;
+      }
+      ['record','access','route','window'].forEach(k=>field(k).addEventListener('change',refresh));
+      refresh();
+    })();
+  </script>
+</section>
+
+</div>
+</main>
+<footer><div class="wrap"><span>Yash Bodhare · Offline demonstration · No data is sent</span>
+<a href="../index.html">Marketing dashboard ↑</a></div></footer>
+</body>
+</html>

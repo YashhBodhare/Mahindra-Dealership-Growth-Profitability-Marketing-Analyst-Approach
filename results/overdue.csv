@@ -1,0 +1,8 @@
+outlet,order_id,promised_on,days_late,review
+T02,ORD-01198,2026-09-11,80,Check allocation
+M01,ORD-01230,2026-09-18,73,Check loan
+T02,ORD-01231,2026-09-20,71,Check allocation
+M01,ORD-01254,2026-09-24,67,Check allocation
+M02,ORD-01250,2026-10-09,52,Check allocation
+M01,ORD-01199,2026-10-15,46,Check allocation and loan
+T02,ORD-01203,2026-10-18,43,Check loan

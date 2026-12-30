@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Bolero fits your needs? | Bolero case study</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap mast"><a href="../index.html" class="brand">Bolero / Marketing analyst</a>
+<a href="../index.html#tools">All demos</a></div></header>
+<main class="toolwrap"><p class="tag">Mumbai and Thane &nbsp; / &nbsp; Portfolio simulation</p>
+<h1>Which Bolero fits your needs?</h1>
+<p>Compare three diesel variants using the 28 December 2026 case snapshot. Prices are indicative ex-showroom figures. Confirm the model year, local charges, equipment and availability with a dealer.</p>
+<div class="tool" id="compare">
+ <p class="tag">Comparison demo</p>
+ <div class="controls">
+  <button id="va">A · Comparison table</button><button id="vb">B · Feature selector</button>
+ </div>
+ <div id="interactive">
+  <h2>Which feature matters most?</h2>
+  <div class="controls" id="features"></div><p class="note" id="match" aria-live="polite"></p>
+ </div>
+ <div class="scroll">
+  <table aria-label="Indicative diesel variant comparison"><thead><tr><th>Bolero</th><th>B6</th><th>B6(O)</th><th>B8</th></tr></thead>
+   <tbody>
+    <tr><th>Ex-showroom</th><td>₹9.37 lakh</td><td>₹9.69 lakh</td><td>₹9.99 lakh</td></tr>
+    <tr><th>Touchscreen</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><th>Rear wiper</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+    <tr><th>Fog lamps</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+    <tr><th>Wheels</th><td>Steel</td><td>Steel</td><td>Alloy</td></tr>
+    <tr><th>Seats</th><td>Fabric</td><td>Fabric</td><td>Leatherette</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="muted">See the dated manufacturer and dealer checks in <a href="../fieldwork/competitors.md">the source comparison</a>. This prototype cannot reserve a car or confirm a price.</p>
+ <div class="controls"><button class="primary" id="open">Prepare quote request</button><button id="help">Booking help</button></div>
+</div>
+<div class="tool" id="request" hidden>
+ <h2 id="heading">Prepare quote request</h2>
+ <div class="grid">
+  <label>City<select id="city"><option>Thane</option><option>Mumbai</option></select></label>
+  <label>Message language<select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select></label>
+ </div>
+ <div id="sale">
+  <div class="controls">
+   <label>Variant<select id="variant"><option>B6</option><option>B6(O)</option><option>B8</option></select></label>
+   <label>Preferred delivery<select id="window"><option>Flexible</option><option>Within 30 days</option><option>Within 60 days</option></select></label>
+  </div>
+  <div id="warning" class="flag" role="status" hidden><p id="mismatch"></p>
+   <button id="fix">Use matching version</button> <button id="drop">Remove feature requirement</button>
+  </div>
+  <label><input type="checkbox" id="emi"> Include the EMI breakdown</label>
+  <label><input type="checkbox" id="space"> Ask for a seven-seat luggage check at a test drive</label>
+ </div>
+ <div id="support" hidden>
+  <div class="controls"><label>Order issue<select id="issue"><option>Allocation update</option><option>Promised date has passed</option></select></label></div>
+  <p>Share the booking reference only through a secure, verified dealer channel.</p>
+ </div>
+ <div class="controls"><button class="primary" id="preview">Preview message</button></div>
+ <div class="note" id="copybox" hidden>
+  <div id="draft" aria-live="polite"></div>
+  <div class="controls"><button id="copy">Copy message</button><button id="save">Save draft</button></div>
+  <div id="feedback" role="status"></div>
+ </div>
+</div>
+<div class="tool">
+ <h2>How much might diesel cost?</h2>
+ <div class="viz-controls">
+  <label>Monthly distance (km)<input id="distance" type="number" min="0" max="50000" step="any" value="1000" required></label>
+  <label>Assumed efficiency (km/l)<input id="efficiency" type="number" min="0.1" max="100" step="any" value="12" required></label>
+  <label>Diesel price (₹/l)<input id="diesel" type="number" min="0.1" max="1000" step="any" value="90" required></label>
+ </div>
+ <div class="note" role="status" id="fuel"></div>
+ <p class="muted">Change the sample inputs to suit your driving. Actual mileage varies. Insurance, loan payments, parking, tolls and maintenance are excluded.</p>
+</div>
+<details class="tool">
+ <summary>CRO test view</summary>
+ <p class="muted">Switching versions resets this local session. These are interaction events only. No CRM record, consent or qualified lead is created.</p>
+ <table aria-label="Session events"><thead><tr><th>Sequence</th><th>Version</th><th>Event</th></tr></thead><tbody id="events"></tbody></table>
+ <button id="export">Export session CSV</button>
+</details>
+<script src="../assets/buyer.js"></script>
+
+</main>
+<footer><div class="wrap"><span>Yash Bodhare · Offline demonstration · No data is sent</span>
+<a href="../index.html">Marketing dashboard ↑</a></div></footer>
+</body>
+</html>

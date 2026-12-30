@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1024 338"><title id="title">Outcomes of 230 quoted enquiries</title><desc id="desc">132 did not book, including 96 losses and 36 still open. Of the 98 bookings 56 reached delivery, 21 were cancelled and 21 pending.</desc><rect width="1024" height="338" rx="18" fill="#f5f6f3"/><g font-family="Arial, sans-serif">
+<text x="34" y="48" fill="#112f37" font-weight="700" font-size="32" text-anchor="start">What happened after 230 Bolero quotes?</text>
+<text x="34" y="83" fill="#425961" font-weight="400" font-size="20" text-anchor="start">One outcome per quoted enquiry at day 30  ·  Mumbai and Thane</text>
+<text x="34" y="137" fill="#112f37" font-weight="700" font-size="24" text-anchor="start">132 without a booking</text>
+<text x="595" y="137" fill="#112f37" font-weight="700" font-size="24" text-anchor="start">98 booked</text>
+<rect x="34" y="154" width="391.85" height="59" rx="3" fill="#35545e"/>
+<text x="229.42608695652171" y="193" fill="white" font-weight="700" font-size="25" text-anchor="middle">96</text>
+<rect x="428.85217391304343" y="154" width="145.07" height="59" rx="3" fill="#647982"/>
+<text x="500.8869565217391" y="193" fill="white" font-weight="700" font-size="25" text-anchor="middle">36</text>
+<rect x="586.9217391304347" y="154" width="227.33" height="59" rx="3" fill="#0b7260"/>
+<text x="700.0869565217391" y="193" fill="white" font-weight="700" font-size="25" text-anchor="middle">56</text>
+<rect x="817.2521739130434" y="154" width="83.37" height="59" rx="3" fill="#ad3c32"/>
+<text x="858.4391304347826" y="193" fill="white" font-weight="700" font-size="25" text-anchor="middle">21</text>
+<rect x="903.6260869565217" y="154" width="83.37" height="59" rx="3" fill="#936120"/>
+<text x="944.8130434782609" y="193" fill="white" font-weight="700" font-size="25" text-anchor="middle">21</text>
+<rect x="34" y="247" width="16" height="16" rx="3" fill="#35545e"/>
+<text x="58" y="262" fill="#112f37" font-weight="500" font-size="19" text-anchor="start">Lost</text>
+<rect x="160" y="247" width="16" height="16" rx="3" fill="#647982"/>
+<text x="184" y="262" fill="#112f37" font-weight="500" font-size="19" text-anchor="start">Open quote</text>
+<rect x="357" y="247" width="16" height="16" rx="3" fill="#0b7260"/>
+<text x="381" y="262" fill="#112f37" font-weight="500" font-size="19" text-anchor="start">Delivered</text>
+<rect x="550" y="247" width="16" height="16" rx="3" fill="#ad3c32"/>
+<text x="574" y="262" fill="#112f37" font-weight="500" font-size="19" text-anchor="start">Cancelled</text>
+<rect x="738" y="247" width="16" height="16" rx="3" fill="#936120"/>
+<text x="762" y="262" fill="#112f37" font-weight="500" font-size="19" text-anchor="start">Pending</text>
+<text x="34" y="309" fill="#425961" font-weight="400" font-size="19" text-anchor="start">The 36 open quotes need a status check. The 21 pending orders need a delivery update.</text>
+</g></svg>
